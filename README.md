@@ -1,6 +1,6 @@
 # FraudStream • Détection de fraude bancaire
 
-**Younes Radouani · 5IAD Anfa G2 · EMSI Casablanca**  
+**Younes Radouani, Malak Najih et Ghali Oughzal · 5IAD Anfa G2 · EMSI Casablanca**  
 Processus décisionnel en Big Data · Mme Fatima Ezzahra MDARBI
 
 Dans quel cas faut-il accepter davantage de fausses alertes pour détecter plus de fraudes ?
