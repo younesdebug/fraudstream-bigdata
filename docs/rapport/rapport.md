@@ -1,6 +1,6 @@
 # FraudStream
 ## Détection de fraude bancaire et coût des erreurs
-**Younes Radouani • EMSI Casablanca • 5IAD Anfa G2**
+**Younes Radouani, Malak Najih et Ghali Oughzal • EMSI Casablanca • 5IAD Anfa G2**
 
 Processus décisionnel en Big Data • Mme Fatima Ezzahra MDARBI
 
